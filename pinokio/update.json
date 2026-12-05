@@ -1,0 +1,2 @@
+{"run":[{"method":"shell.run","params":{"message":["git pull","pip install -r requirements.txt"],"venv":"env"}},{"method":"notify","params":{"html":"Updated. Click <b>Start</b> to run the latest version."}}]}
+
