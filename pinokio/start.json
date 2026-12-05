@@ -1,0 +1,1 @@
+{"daemon":true,"run":[{"method":"shell.run","params":{"message":["streamlit run app.py --server.headless true --browser.gatherUsageStats false"],"on":[{"done":true,"event":"/(http:\\/\\/localhost:[0-9]+)/"}],"venv":"env"}},{"method":"local.set","params":{"url":"{{input.event[1]}}"}}]}
