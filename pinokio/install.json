@@ -1,0 +1,1 @@
+{"run":[{"method":"shell.run","params":{"message":["pip install -r requirements.txt"],"venv":"env"}},{"method":"notify","params":{"html":"Installed. Click <b>Start</b>, wait a few seconds, then click <b>Open Web UI</b>. The dashboard loads live silver prices from Yahoo Finance, so it needs an internet connection. No API key required."}}]}
